@@ -1,0 +1,232 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="페이지-1" id="uEvMXF_dq91Rs5b_ghV8">
+    <mxGraphModel dx="1488" dy="782" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-1" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="XxxController" vertex="1">
+          <mxGeometry height="86" width="160" x="160" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-2" parent="-0X8NLl7kTb5E_5n28sx-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ field: type" vertex="1">
+          <mxGeometry height="26" width="160" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-3" parent="-0X8NLl7kTb5E_5n28sx-1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="160" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-4" parent="-0X8NLl7kTb5E_5n28sx-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+&amp;nbsp;" vertex="1">
+          <mxGeometry height="26" width="160" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-5" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="XxxService" vertex="1">
+          <mxGeometry height="86" width="160" x="160" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-6" parent="-0X8NLl7kTb5E_5n28sx-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ field: type" vertex="1">
+          <mxGeometry height="26" width="160" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-7" parent="-0X8NLl7kTb5E_5n28sx-5" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="160" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-8" parent="-0X8NLl7kTb5E_5n28sx-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ 업무로직" vertex="1">
+          <mxGeometry height="26" width="160" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-9" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="XxxDAO" vertex="1">
+          <mxGeometry height="86" width="160" x="160" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-10" parent="-0X8NLl7kTb5E_5n28sx-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ field: type" vertex="1">
+          <mxGeometry height="26" width="160" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-11" parent="-0X8NLl7kTb5E_5n28sx-9" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="160" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-12" parent="-0X8NLl7kTb5E_5n28sx-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ DB업무" vertex="1">
+          <mxGeometry height="26" width="160" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-14" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="MemberJoinController" vertex="1">
+          <mxGeometry height="110" width="440" x="500" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-15" parent="-0X8NLl7kTb5E_5n28sx-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- memberJoinS : MemberJoinService" vertex="1">
+          <mxGeometry height="26" width="440" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-16" parent="-0X8NLl7kTb5E_5n28sx-14" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="440" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-17" parent="-0X8NLl7kTb5E_5n28sx-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ memberForm() : String // 회원가입 화면 폼&lt;div&gt;+ idDuplicate( String, Model ) : String // ID 중복검사&lt;/div&gt;&lt;div&gt;+ memberJoinProcess( MemberDTO, Model ) : String // 회원정보 저장&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="440" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-50" edge="1" parent="1" source="-0X8NLl7kTb5E_5n28sx-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="-0X8NLl7kTb5E_5n28sx-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-18" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="MemberJoinService" vertex="1">
+          <mxGeometry height="110" width="440" x="500" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-19" parent="-0X8NLl7kTb5E_5n28sx-18" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- memberJoinDAO : MemberJoinDAO" vertex="1">
+          <mxGeometry height="26" width="440" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-20" parent="-0X8NLl7kTb5E_5n28sx-18" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="440" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-21" parent="-0X8NLl7kTb5E_5n28sx-18" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ idDuplicate(String) : boolean // ID 중복 검사&lt;/div&gt;&lt;div&gt;+ memberJoinProcess(MemberDTO) : boolean // 회원정보 저장&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="440" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-51" edge="1" parent="1" source="-0X8NLl7kTb5E_5n28sx-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="-0X8NLl7kTb5E_5n28sx-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-22" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="MemberJoinDAO" vertex="1">
+          <mxGeometry height="100" width="360" x="540" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-23" parent="-0X8NLl7kTb5E_5n28sx-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ field: type" vertex="1">
+          <mxGeometry height="26" width="360" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-24" parent="-0X8NLl7kTb5E_5n28sx-22" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="360" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-25" parent="-0X8NLl7kTb5E_5n28sx-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ selectIdCnt( String ) : int // ID가 존재하는지 카운트 숫자로 반환&lt;div&gt;+ insertMember( MemberDTO ) : void // 회원 정보 DB에 저장&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="360" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-26" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="MemberDTO" vertex="1">
+          <mxGeometry height="290" width="340" x="390" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-27" parent="-0X8NLl7kTb5E_5n28sx-26" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- memberId : String // 멤버 아이디&lt;/div&gt;- email : String // 회원이메일&lt;div&gt;- memberName : String // 회원 이름&lt;/div&gt;&lt;div&gt;- nickName : String // 회원 닉네임&lt;/div&gt;&lt;div&gt;- genderCode : String // 회원 성별&lt;/div&gt;&lt;div&gt;- phoneNumber : String // 회원 전화번호&lt;/div&gt;&lt;div&gt;- passwordHash : String // 회원 비밀번호&lt;/div&gt;&lt;div&gt;- birthDate : Date // 회원 생년월일&lt;/div&gt;&lt;div&gt;- privacyConsentYN : String // 개인정보 동의 여부&lt;/div&gt;&lt;div&gt;- profileImageURL : String // 회원 프로필 이미지&lt;/div&gt;&lt;div&gt;- memberStatus : String // 회원 계정 상태&lt;/div&gt;&lt;div&gt;- createAt : Date // 회원가입 일시&lt;/div&gt;&lt;div&gt;- updateAt : Date // 회원정보 수정 일시&lt;/div&gt;&lt;div&gt;- withDrawnAt : Date // 회원탈퇴 일시&lt;/div&gt;" vertex="1">
+          <mxGeometry height="214" width="340" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-28" parent="-0X8NLl7kTb5E_5n28sx-26" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="340" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-29" parent="-0X8NLl7kTb5E_5n28sx-26" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getter()&lt;div&gt;+ setter()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="42" width="340" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-30" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="LoginController" vertex="1">
+          <mxGeometry height="150" width="440" x="1030" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-31" parent="-0X8NLl7kTb5E_5n28sx-30" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- loginS : LoginService" vertex="1">
+          <mxGeometry height="26" width="440" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-32" parent="-0X8NLl7kTb5E_5n28sx-30" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="440" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-33" parent="-0X8NLl7kTb5E_5n28sx-30" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ loginForm() : String // 로그인 화면 폼&lt;div&gt;+ loginCheck( LoginDTO, Model ) : String // 로그인 체크 ( email, password )&lt;/div&gt;&lt;div&gt;+ myPage() : String // 마이페이지로 이동&lt;/div&gt;&lt;div&gt;+ myAlarm() : AlarmDTO // 나에게 온 알람들&lt;/div&gt;&lt;div&gt;+ logout() : String // 로그아웃&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="440" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-53" edge="1" parent="1" source="-0X8NLl7kTb5E_5n28sx-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="-0X8NLl7kTb5E_5n28sx-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-34" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="LoginService" vertex="1">
+          <mxGeometry height="90" width="490" x="1005" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-35" parent="-0X8NLl7kTb5E_5n28sx-34" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- loginDAO :LoginDAO" vertex="1">
+          <mxGeometry height="26" width="490" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-36" parent="-0X8NLl7kTb5E_5n28sx-34" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="490" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-37" parent="-0X8NLl7kTb5E_5n28sx-34" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ loginCheck ( LoginDTO ) : LoginDomain// 로그인 성공||실패 체크&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;( email, password )&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="490" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-52" edge="1" parent="1" source="-0X8NLl7kTb5E_5n28sx-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="-0X8NLl7kTb5E_5n28sx-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-38" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="LoginDAO" vertex="1">
+          <mxGeometry height="90" width="590" x="955" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-39" parent="-0X8NLl7kTb5E_5n28sx-38" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ field: type" vertex="1">
+          <mxGeometry height="26" width="590" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-40" parent="-0X8NLl7kTb5E_5n28sx-38" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="590" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-41" parent="-0X8NLl7kTb5E_5n28sx-38" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ selectLoginMember( LoginDTO ) : LoginDomain // 성공시 회원 정보반환 ( email, password )" vertex="1">
+          <mxGeometry height="30" width="590" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-42" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="LoginDomain" vertex="1">
+          <mxGeometry height="160" width="430" x="800" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-43" parent="-0X8NLl7kTb5E_5n28sx-42" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- memberId : String // 회원 아이디&lt;div&gt;- email : String // 회원 이메일&lt;/div&gt;&lt;div&gt;- memberName : String // 회원 이름&lt;/div&gt;&lt;div&gt;- profileImageURL : String //&amp;nbsp; 회원 프로필 이미지&lt;/div&gt;&lt;div&gt;- memberStatus : String // 회원 계정 상태&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="430" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-44" parent="-0X8NLl7kTb5E_5n28sx-42" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="430" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-45" parent="-0X8NLl7kTb5E_5n28sx-42" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getter()&lt;div&gt;+ setter()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="42" width="430" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-46" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="LoginDTO" vertex="1">
+          <mxGeometry height="120" width="250" x="890" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-47" parent="-0X8NLl7kTb5E_5n28sx-46" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- email : String // 회원 이메일&lt;div&gt;- password : String // 회원 비밀번호&lt;/div&gt;" vertex="1">
+          <mxGeometry height="44" width="250" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-48" parent="-0X8NLl7kTb5E_5n28sx-46" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="250" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-49" parent="-0X8NLl7kTb5E_5n28sx-46" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getter()&lt;div&gt;+ setter()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="42" width="250" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-66" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="AlarmDomain" vertex="1">
+          <mxGeometry height="100" width="180" x="1310" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-67" parent="-0X8NLl7kTb5E_5n28sx-66" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&amp;nbsp;- alarmList : List&amp;lt;ReportDTO&amp;gt;" vertex="1">
+          <mxGeometry height="26" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-68" parent="-0X8NLl7kTb5E_5n28sx-66" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="180" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-69" parent="-0X8NLl7kTb5E_5n28sx-66" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getter()&lt;div&gt;+ setter()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="180" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-70" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="MemberDashBoardController" vertex="1">
+          <mxGeometry height="170" width="420" x="1680" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-71" parent="-0X8NLl7kTb5E_5n28sx-70" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- member&lt;span style=&quot;font-weight: 700; text-align: center;&quot;&gt;DashBoard&lt;/span&gt;S : member&lt;span style=&quot;font-weight: 700; text-align: center;&quot;&gt;DashBoard&lt;/span&gt;Service" vertex="1">
+          <mxGeometry height="26" width="420" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-72" parent="-0X8NLl7kTb5E_5n28sx-70" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="420" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-73" parent="-0X8NLl7kTb5E_5n28sx-70" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ member&lt;span style=&quot;font-weight: 700; text-align: center;&quot;&gt;DashBoard&lt;/span&gt;Form() : String // 회원 대시보드 화면 폼&lt;div&gt;+ usersPlansReviewed(PlanDTO) : String // 다른 사람들이 만든 플랜 상세보기&lt;/div&gt;&lt;div&gt;+ myCreatePlanReviewed(PlanDTO) : String // 내가 만든 플랜 편집페이지&lt;/div&gt;&lt;div&gt;+ myCreatePlan() : String // 내 플랜 만들러가기 플랜 설정 페이지로 이동&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="420" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-82" edge="1" parent="1" source="-0X8NLl7kTb5E_5n28sx-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="-0X8NLl7kTb5E_5n28sx-70">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-74" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 400; text-align: left;&quot;&gt;Member&lt;/span&gt;DashBoardService" vertex="1">
+          <mxGeometry height="90" width="580" x="1600" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-75" parent="-0X8NLl7kTb5E_5n28sx-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- member&lt;span style=&quot;font-weight: 700; text-align: center;&quot;&gt;DashBoard&lt;/span&gt;DAO : Member&lt;span style=&quot;font-weight: 700; text-align: center;&quot;&gt;DashBoard&lt;/span&gt;DAO" vertex="1">
+          <mxGeometry height="26" width="580" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-76" parent="-0X8NLl7kTb5E_5n28sx-74" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="580" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-77" parent="-0X8NLl7kTb5E_5n28sx-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ memberDashBoardData() : MemberDashBoardDomain // 첫 회원 대시보드 화면 셋팅에 필요한 값 가져오기&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="580" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-83" edge="1" parent="1" source="-0X8NLl7kTb5E_5n28sx-78" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="-0X8NLl7kTb5E_5n28sx-74">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-78" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 400; text-align: left;&quot;&gt;Member&lt;/span&gt;DashBoardDAO" vertex="1">
+          <mxGeometry height="90" width="570" x="1605" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-79" parent="-0X8NLl7kTb5E_5n28sx-78" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ field: type" vertex="1">
+          <mxGeometry height="26" width="570" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-80" parent="-0X8NLl7kTb5E_5n28sx-78" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="570" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-81" parent="-0X8NLl7kTb5E_5n28sx-78" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ selectMemberDashBoardForm() : MemberDashBoardDomain // 회원 대시보드에 뿌려줄 데이터들을 반환" vertex="1">
+          <mxGeometry height="30" width="570" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-84" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="MemberDashBoardDomain" vertex="1">
+          <mxGeometry height="130" width="620" x="1600" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-85" parent="-0X8NLl7kTb5E_5n28sx-84" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- usersPlansList() : List&amp;lt;PlanDomain&amp;gt; // 회원 대시보드 상단에 보여줄 다른 회원들이 만든 플랜 5개를 담아둘 리스트&lt;div&gt;- myCreatePlansList() : List&amp;lt;PlanDomain&amp;gt; // 내가 만든 플랜들을 보여주는 리스트&lt;/div&gt;&lt;div&gt;- myReviewedPlansList() : List&amp;lt;planDomain&amp;gt; // 내가 최근에 본 플랜 리스트&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="620" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-86" parent="-0X8NLl7kTb5E_5n28sx-84" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="620" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="-0X8NLl7kTb5E_5n28sx-87" parent="-0X8NLl7kTb5E_5n28sx-84" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getter()&lt;div&gt;+ setter()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="42" width="620" y="88" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
